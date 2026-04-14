@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Million Keywords">
+  <rect width="128" height="128" rx="28" fill="#0f1419"/>
+  <rect x="14" y="14" width="100" height="100" rx="22" fill="#15202b" stroke="#2f3336" stroke-width="4"/>
+  <path d="M34 86V42h10l20 26 20-26h10v44H83V58L64 82 45 58v28H34Z" fill="#f7f9f9"/>
+  <circle cx="93" cy="93" r="11" fill="#1d9bf0"/>
+  <path d="M98.8 98.8 106 106" stroke="#f7f9f9" stroke-width="4" stroke-linecap="round"/>
+</svg>
